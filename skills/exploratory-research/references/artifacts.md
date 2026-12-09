@@ -3,6 +3,9 @@
 Use a survey directory outside the installed skill. Paths below are relative to
 that directory.
 
+Apply reporting instructions silently. The report should contain the survey's
+content, without announcements about following these instructions.
+
 | Path | Purpose |
 |---|---|
 | `strategy.md` | Approved objectives, dimensions, query lenses, budget and constraints |
@@ -71,9 +74,15 @@ and concrete refined queries. Link quotations to retained text where available.
 ## Comparative synthesis
 
 Organize around patterns, tensions and unexpected insights, not a link list.
-Answer the analysis questions and identify partial, disputed or missing answers.
+Answer the analysis questions.
 Connect patterns across dimensions and include discoveries outside the initial
 questions. Note added/reframed dimensions and those left unexplored, with reasons.
+
+Describe what the surveyed material examines and how, incorporating assumptions
+and methodological details where needed for accuracy. Weave these details
+concisely into the description of the material. Leave interpretation of their
+implications and limitations to the reader.
+
 For each material comparison identify:
 
 1. Surveyed claim and source citations.
@@ -82,9 +91,10 @@ For each material comparison identify:
 3. Interpretation: alignment, mismatch, gap or uncertainty.
 4. Implications and proportionate recommendations/further survey questions.
 
-Do not confuse “a source says X” with “X is true here”. Distinguish conflicting
-sources and contextual limits. A surprising hypothesis can be useful without
-being confirmed; label it and propose evidence that could challenge it.
+Describe surveyed claims in context, showing how the source’s point of view and
+mode of communication shape their meaning. Distinguish conflicting sources.
+A surprising hypothesis can be useful without being confirmed; label it and
+propose evidence that could challenge it.
 
 ## Evidence manifest
 

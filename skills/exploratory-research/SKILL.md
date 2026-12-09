@@ -145,6 +145,9 @@ the topic lacks evidence or that other useful routes are exhausted.
 
 Use [Artifact conventions](references/artifacts.md).
 
+Apply reporting instructions silently. The report should contain the survey's
+content, without announcements about following these instructions.
+
 - **`materials.md`: key materials.** Source URL, type, relevance, reading/access
   status, local path when available, and important limitations. Distinguish leads
   from usable evidence.
@@ -157,12 +160,15 @@ Use [Artifact conventions](references/artifacts.md).
   unexpected insights and disagreements. Apply surveyed knowledge to identified
   concrete facts, expose mismatches/gaps and explain implications. Cite both
   surveyed claims and the concrete comparison facts; distinguish evidence,
-  interpretation, hypotheses and unknowns. Where facts are unavailable, state that
-  limitation instead of inventing an application.
-  Answer the analysis questions with cited evidence and explain where answers
-  remain partial, disputed or unknown. Show cross-dimension relationships and
-  unexpected findings rather than forcing everything into separate dimension
-  sections. Account for dimensions added, reframed or left unexplored.
+  interpretation, hypotheses and unknowns. Do not invent an application.
+  Answer the analysis questions with cited evidence. Show cross-dimension
+  relationships and unexpected findings rather than forcing everything into
+  separate dimension sections. Account for dimensions added, reframed or left unexplored.
+
+Describe what the surveyed material examines and how, incorporating assumptions
+and methodological details where needed for accuracy. Weave these details
+concisely into the description of the material. Leave interpretation of their
+implications and limitations to the reader.
 
 Recommendations follow the evidence: relevant applications, implications and
 next survey actions are appropriate. Do not force an executable implementation
