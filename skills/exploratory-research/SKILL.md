@@ -55,6 +55,7 @@ Include:
   whole initial query plan before learning from sources. Adjust phrase quoting,
   synonyms and specificity when results are sparse or noisy; search syntax alone
   cannot make a poorly chosen combination selective or relevant.
+- Derive search vocabulary across theory and practice. From a practical technique, identify what it changes, what relationships it manipulates, and what processes may explain its effects; translate these into theoretical search terms. From a theoretical insight, identify concrete structures, conditions, operations, and technical problems that become relevant in light of that insight; discover the vocabulary practitioners use to discuss them. Use the resulting terms to investigate new questions and relationships, rather than merely finding equivalent terminology or instances of established theories.
 - Use negative terms to remove demonstrated noise, not potentially valuable
   categories: prefer `-coursework` or `-assignment` to indiscriminate `-tutorial`.
 - When appropriate, combine authoritative domains (`site:arxiv.org`, `site:acm.org`,
@@ -86,7 +87,7 @@ approval. Record useful out-of-scope leads without silently pursuing a new surve
 
 ## 3. Explore broadly and deepen selectively
 
-Use a revisable loop, not a fixed sequence ending in synthesis only once:
+Use a revisable loop, not a fixed sequence ending in synthesis only once. Apply the principles in **Design searches** throughout the loop, using newly acquired knowledge to generate and refine search vocabulary, query combinations, and exploration routes.
 
 1. **Map the field:** capture terminology, competing vocabularies, people, venues,
    communities, source types and open questions in `map.md`. Keep a frontier of
@@ -124,6 +125,32 @@ Use a revisable loop, not a fixed sequence ending in synthesis only once:
    Refine or add dimensions within the approved objective as understanding develops;
    record the reason. Changed strategic objectives or increased budget still
    require User approval.
+
+### Deepen the understanding of the subject itself
+
+Do not equate exploratory breadth with the number of disciplines, source types, or adjacent topics visited. Seek discoveries that change the understanding of the central subject, including its internal structure, meaningful distinctions, mechanisms, and previously unrecognized problems.
+
+Treat domain-specific terminology, practitioner classifications, recurring difficulties, concrete techniques, and unexplained observations as discovery leads, not merely as evidence for existing analysis dimensions.
+
+Investigate what these concepts refer to, how they relate to one another, and what further questions they generate. Allow discoveries within the subject itself to reshape the initial analysis dimensions and redirect exploration.
+
+Prioritize unresolved questions about the subject over the accumulation of additional perspectives that leave the central understanding substantially unchanged.
+
+### Prioritize substantive discovery over source evaluation
+
+Distinguish the evidential reliability of a source from its value for discovery. Authority, methodological rigor, and broad applicability do not by themselves make a source informative for the research objective.
+
+Assess discovery value by what a source adds to the current understanding of the subject, the specificity of its content, and the further inquiries it enables.
+
+Prioritize material that reveals concrete practices, domain-specific distinctions, mechanisms, recurring difficulties, and previously unexplored phenomena. Practitioner accounts, specialized discussions, and narrowly scoped technical material can provide valuable discovery leads without establishing general claims.
+
+Do not confuse the narrow applicability of specialized knowledge with low information value. Concrete accounts of particular conditions, techniques, and problems may be more informative than broadly applicable advice.
+
+Use official documentation for authoritative information about specifications, definitions, and documented behavior. Do not give generic official guidance disproportionate attention merely because it is authoritative or broadly applicable.
+
+Treat source evaluation as a supporting activity, not an independent research objective. Pursue methodological disputes, replication studies, and questions of generalizability when resolving them would materially advance the understanding of the subject. Do not let these inquiries displace exploration of substantive domain questions.
+
+Avoid spending exploration resources on additional support for familiar advice or already established points when more informative questions remain unexplored.
 
 ### When to stop
 
