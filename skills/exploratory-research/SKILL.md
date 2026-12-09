@@ -125,9 +125,18 @@ Use a revisable loop, not a fixed sequence ending in synthesis only once:
    record the reason. Changed strategic objectives or increased budget still
    require User approval.
 
-Stop when strategically useful further exploration is not justified within the
-remaining agreed budget, or when the budget/access boundary is reached. Record
-the reason, evidence limitations, unvisited routes and proposed follow-ups.
+### When to stop
+
+Continue exploring when discoveries suggest promising directions for developing
+or changing the current understanding.
+
+Stop when the approved budget or access constraints prevent further exploration,
+or when trying different directions yields mostly repetition without useful
+development.
+
+Having enough material to write a coherent report is not a stopping condition.
+
+Record the reason, evidence limitations, unvisited routes and proposed follow-ups.
 Local coverage or overlap does not establish field-wide completion.
 An access barrier in one route does not establish that
 the topic lacks evidence or that other useful routes are exhausted.
